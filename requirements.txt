@@ -1,0 +1,17 @@
+# Ambiente das analises; Python 3.11. Usar ambiente virtual separado.
+ipykernel==7.2.0
+matplotlib==3.11.1
+nbclient==0.11.0
+nbformat==5.11.1
+numpy==2.4.6
+pandas==3.0.3
+patsy==1.0.3
+scipy==1.17.1
+statsmodels==0.15.0
+scikit-learn==1.9.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+optuna==4.5.0
+xgboost==3.1.2
+mlxtend==0.23.4
+xlrd>=2.0.1,<3

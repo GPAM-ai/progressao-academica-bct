@@ -1,0 +1,93 @@
+[
+  {
+    "arquivo": "01_qualidade_e_recortes.ipynb",
+    "origem_sha256": "a46a1d92cee9ac518f319b24e3b562f9d57ec4d373357650855b98abb14aa60a",
+    "publicado_sha256": "9cb8e8f5b7efe233730fd8b06a8c4d81a9828b68cf439d0387f1e0a702a613f8",
+    "figuras_preservadas": 2,
+    "execucao": "resultados anteriores; sem novo treinamento"
+  },
+  {
+    "arquivo": "02_analise_exploratoria.ipynb",
+    "origem_sha256": "13059b4077de65fd64aab8e4fe53ae13b4fe5ca1e812448933a90d8edc9bd0f8",
+    "publicado_sha256": "4c70a8902b517a792927f1d09424f267156742dfcc4f107a244f129f3dfa852b",
+    "figuras_preservadas": 6,
+    "execucao": "resultados anteriores; sem novo treinamento"
+  },
+  {
+    "arquivo": "04_padroes_instituicoes_e_perfis.ipynb",
+    "origem_sha256": "300c4409fcd6381e8a47f22d493f0ded6af469d5c46eaf948a15745c1b5714b3",
+    "publicado_sha256": "cd9249a7d4b29973800d4fcd69c86fc0fff7d472f3dfd3bc05153b3f3305ab43",
+    "figuras_preservadas": 4,
+    "execucao": "resultados anteriores; sem novo treinamento"
+  },
+  {
+    "arquivo": "06_ampliacao_e_robustez_unifesp.ipynb",
+    "origem_sha256": "35e1da6396245ac4a1be7e42713758fd7b0ae62f0dc55bf39f718229f8aa71be",
+    "publicado_sha256": "982aba12c6961ee1fd3fcccefe451873a8b14806f524d31706b3cbab8cdfcfcd",
+    "figuras_preservadas": 3,
+    "execucao": "resultados anteriores; sem novo treinamento"
+  },
+  {
+    "arquivo": "07_perfis_e_interseccoes_evasao.ipynb",
+    "origem_sha256": "376942188e52762b9548038838e6f251162a248ad7657aacdf425370628e0628",
+    "publicado_sha256": "48e9887633a557d41f963a00eb98d82e414b28cb5f0be0f621f889d785ff53ed",
+    "figuras_preservadas": 16,
+    "execucao": "resultados anteriores; sem novo treinamento"
+  },
+  {
+    "arquivo": "08_contrastes_raciais_e_perfil_trabalho.ipynb",
+    "origem_sha256": "3383ba84d5e1d21cb53a0a4f4e5da7f95aeab3c118c98b4c274425a2f1beac59",
+    "publicado_sha256": "7ab6346281cea38606029608a58570aa2932ca7bc46709ff67df7c9f5fa5ef37",
+    "figuras_preservadas": 4,
+    "execucao": "resultados anteriores; sem novo treinamento"
+  },
+  {
+    "arquivo": "09_sobrevivencia_exploratoria_unifesp.ipynb",
+    "origem_sha256": "e6231e6619217eedb5885ab1de9b9f7ba495e752bbd072d4240225cf8d052949",
+    "publicado_sha256": "6a82b0b7a8966b95e7474a77b1cbd6bc53b0f6ea36587f929e5438baea765e17",
+    "figuras_preservadas": 6,
+    "execucao": "resultados anteriores; sem novo treinamento"
+  },
+  {
+    "arquivo": "19_avaliacao_ml_unifesp.ipynb",
+    "origem_sha256": "7f3d844213ae20afd3f5e4a55bb26120ae32efd09c1a265b03a9ce05b01bf975",
+    "publicado_sha256": "27cf2823ac9313a4f14fbbd70a7ded768f4edb50f9ac40a2a54a5ba07b345dc2",
+    "figuras_preservadas": 4,
+    "execucao": "resultados anteriores; sem novo treinamento"
+  },
+  {
+    "arquivo": "20_avaliacao_ml_ufrn.ipynb",
+    "origem_sha256": "834e3b2422b191c3ad50ae2ed1c3e089832a7ee4e884ea4076c16869b9c8608f",
+    "publicado_sha256": "54f1cb00f2e91e665e1b99918163278dc5cef5b5af9fca128d5f3100af2d736d",
+    "figuras_preservadas": 8,
+    "execucao": "resultados anteriores; sem novo treinamento"
+  },
+  {
+    "arquivo": "21_regras_associacao_ufrn.ipynb",
+    "origem_sha256": "40732d9a8a3aefd553e06e1c523f4668af99cb3b2c2ed841b9b66f6f95f93a62",
+    "publicado_sha256": "3fbb9889d29c3645ee3cd95b79176d0185c5a023dc2eba79d3c38d6df1902500",
+    "figuras_preservadas": 3,
+    "execucao": "resultados anteriores; sem novo treinamento"
+  },
+  {
+    "arquivo": "22_optuna_xgboost_svm_unifesp.ipynb",
+    "origem_sha256": "c69537677c559b92f29e22521a8a123d4e17b9c6fb195240c899b88c4306eadd",
+    "publicado_sha256": "dbdbf348d11f401e69c39502f1225c60e325cc82df00819d4fa65d8df7faf3c3",
+    "figuras_preservadas": 1,
+    "execucao": "resultados anteriores; sem novo treinamento"
+  },
+  {
+    "arquivo": "23_optuna_xgboost_svm_ufrn.ipynb",
+    "origem_sha256": "0bb9c02f67421609e20cd8f4ab49577b2d85089442eabca42aa373388571155a",
+    "publicado_sha256": "64bf0c1dce6752012588feb651d1829f888d55a802b5623b4973f09f4db4f398",
+    "figuras_preservadas": 1,
+    "execucao": "resultados anteriores; sem novo treinamento"
+  },
+  {
+    "arquivo": "18_mulheres_bct.ipynb",
+    "origem_sha256": "59c5222cdb7d6ebc13704009bad22948f5b32c460da5d07c18ad8f2895757a54",
+    "publicado_sha256": "5aa18d9df710700ffa0da72b7a0cd4b0d66f8c62e874bf078488a532935a1e3b",
+    "figuras_preservadas": 2,
+    "execucao": "resultados anteriores; sem novo treinamento"
+  }
+]
