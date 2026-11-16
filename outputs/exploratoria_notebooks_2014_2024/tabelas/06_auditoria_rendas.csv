@@ -1,0 +1,7 @@
+instituicao,campo,n_numerico,n_negativo,n_acima_100000,maximo,criterio
+UFRN,renda_original,4431,0,34,1700000.0,100000 é apenas sinalizador de inspeção; nenhuma correção/imputação foi aplicada.
+UFRN,renda_per_capita,0,0,0,,100000 é apenas sinalizador de inspeção; nenhuma correção/imputação foi aplicada.
+UNIFAL,renda_original,0,0,0,,100000 é apenas sinalizador de inspeção; nenhuma correção/imputação foi aplicada.
+UNIFAL,renda_per_capita,0,0,0,,100000 é apenas sinalizador de inspeção; nenhuma correção/imputação foi aplicada.
+UNIFESP,renda_original,0,0,0,,100000 é apenas sinalizador de inspeção; nenhuma correção/imputação foi aplicada.
+UNIFESP,renda_per_capita,2531,0,1000,7.499999999999991e+54,100000 é apenas sinalizador de inspeção; nenhuma correção/imputação foi aplicada.
