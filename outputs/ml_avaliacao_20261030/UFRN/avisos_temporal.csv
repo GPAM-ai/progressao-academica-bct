@@ -1,0 +1,76 @@
+ajuste,modelo,categoria,mensagem,quantidade
+temporal/perfil/naive_bayes/0/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil/naive_bayes/0/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil/naive_bayes/0/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil/naive_bayes/1/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil/naive_bayes/1/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil/naive_bayes/1/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil/naive_bayes/2/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil/naive_bayes/2/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil/naive_bayes/2/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil/naive_bayes/final,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil/mlp/0/0,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/0/1,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/2/0,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/4/0,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil_academico/naive_bayes/0/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/0/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/0/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/0/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/0/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 7 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/0/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/0/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/0/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/0/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/0/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 7 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/0/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/0/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/0/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/0/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/0/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 7 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/1/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/1/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/1/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/1/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/1/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 7 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/1/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/1/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/1/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/1/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/1/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 7 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/1/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/1/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/1/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/1/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/1/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 7 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/2/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/2/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/2/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/2/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/2/0,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 7 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/2/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/2/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/2/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/2/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/2/1,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 7 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/2/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/2/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/2/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/2/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/2/2,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 7 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/final,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/final,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/final,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/final,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/naive_bayes/final,naive_bayes,UserWarning,"Bins whose width are too small (i.e., <= 1e-8) in feature 7 are removed. Consider decreasing the number of bins.",1
+temporal/perfil_academico/mlp/0/0,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil_academico/mlp/0/1,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil_academico/mlp/0/2,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil_academico/mlp/1/0,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil_academico/mlp/2/0,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil_academico/mlp/2/1,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil_academico/mlp/2/2,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil_academico/mlp/3/0,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil_academico/mlp/4/0,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil_academico/mlp/4/1,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil_academico/mlp/4/2,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1

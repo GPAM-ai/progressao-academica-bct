@@ -1,0 +1,240 @@
+[
+  {
+    "bloco": "perfil",
+    "modelo": "logistica_l2",
+    "parametros": {
+      "C": 0.1,
+      "class_weight": null
+    },
+    "brier_interno": 0.19601195741705602,
+    "limiares": {
+      "bruta": 0.66,
+      "calibrada": 0.65
+    },
+    "f1_macro_validacao": 0.5722757003519279,
+    "brier_validacao": 0.18399262569735236,
+    "variaveis": [
+      "sexo",
+      "raca",
+      "cotista",
+      "forma_ingresso",
+      "escola",
+      "idade_ingresso",
+      "log_renda"
+    ],
+    "iteracoes": "[32]",
+    "segundos_ajuste_final": 0.125
+  },
+  {
+    "bloco": "perfil",
+    "modelo": "naive_bayes",
+    "parametros": {
+      "alpha": 5.0
+    },
+    "brier_interno": 0.20110996081014265,
+    "limiares": {
+      "bruta": 0.65,
+      "calibrada": 0.62
+    },
+    "f1_macro_validacao": 0.5719282238442822,
+    "brier_validacao": 0.18570953606512192,
+    "variaveis": [
+      "sexo",
+      "raca",
+      "cotista",
+      "forma_ingresso",
+      "escola",
+      "idade_ingresso",
+      "log_renda"
+    ],
+    "iteracoes": null,
+    "segundos_ajuste_final": 0.0940000000045984
+  },
+  {
+    "bloco": "perfil",
+    "modelo": "random_forest",
+    "parametros": {
+      "class_weight": null,
+      "max_depth": null,
+      "min_samples_leaf": 10
+    },
+    "brier_interno": 0.19672202075258283,
+    "limiares": {
+      "bruta": 0.63,
+      "calibrada": 0.62
+    },
+    "f1_macro_validacao": 0.5447866132320889,
+    "brier_validacao": 0.1856061231370271,
+    "variaveis": [
+      "sexo",
+      "raca",
+      "cotista",
+      "forma_ingresso",
+      "escola",
+      "idade_ingresso",
+      "log_renda"
+    ],
+    "iteracoes": null,
+    "segundos_ajuste_final": 5.578000000001339
+  },
+  {
+    "bloco": "perfil",
+    "modelo": "mlp",
+    "parametros": {
+      "alpha": 1.0,
+      "hidden_layer_sizes": [
+        64
+      ],
+      "learning_rate_init": 0.001
+    },
+    "brier_interno": 0.19626707439327806,
+    "limiares": {
+      "bruta": 0.65,
+      "calibrada": 0.64
+    },
+    "f1_macro_validacao": 0.5697145285880844,
+    "brier_validacao": 0.18339595101648884,
+    "variaveis": [
+      "sexo",
+      "raca",
+      "cotista",
+      "forma_ingresso",
+      "escola",
+      "idade_ingresso",
+      "log_renda"
+    ],
+    "iteracoes": 100,
+    "segundos_ajuste_final": 4.515999999995984
+  },
+  {
+    "bloco": "perfil_academico",
+    "modelo": "logistica_l2",
+    "parametros": {
+      "C": 0.1,
+      "class_weight": null
+    },
+    "brier_interno": 0.14259918199713528,
+    "limiares": {
+      "bruta": 0.72,
+      "calibrada": 0.71
+    },
+    "f1_macro_validacao": 0.7409707844490453,
+    "brier_validacao": 0.13720665079397737,
+    "variaveis": [
+      "sexo",
+      "raca",
+      "cotista",
+      "forma_ingresso",
+      "escola",
+      "idade_ingresso",
+      "log_renda",
+      "disciplinas_avaliadas",
+      "numero_reprovacoes",
+      "proporcao_reprovacoes",
+      "media_notas",
+      "media_faltas",
+      "proporcao_reprovacoes_faltas"
+    ],
+    "iteracoes": "[31]",
+    "segundos_ajuste_final": 0.17199999999866122
+  },
+  {
+    "bloco": "perfil_academico",
+    "modelo": "naive_bayes",
+    "parametros": {
+      "alpha": 5.0
+    },
+    "brier_interno": 0.18596711466037572,
+    "limiares": {
+      "bruta": 0.48,
+      "calibrada": 0.62
+    },
+    "f1_macro_validacao": 0.7321530116681148,
+    "brier_validacao": 0.1690536992664743,
+    "variaveis": [
+      "sexo",
+      "raca",
+      "cotista",
+      "forma_ingresso",
+      "escola",
+      "idade_ingresso",
+      "log_renda",
+      "disciplinas_avaliadas",
+      "numero_reprovacoes",
+      "proporcao_reprovacoes",
+      "media_notas",
+      "media_faltas",
+      "proporcao_reprovacoes_faltas"
+    ],
+    "iteracoes": null,
+    "segundos_ajuste_final": 0.1559999999954016
+  },
+  {
+    "bloco": "perfil_academico",
+    "modelo": "random_forest",
+    "parametros": {
+      "class_weight": null,
+      "max_depth": null,
+      "min_samples_leaf": 10
+    },
+    "brier_interno": 0.144489546305713,
+    "limiares": {
+      "bruta": 0.65,
+      "calibrada": 0.64
+    },
+    "f1_macro_validacao": 0.7451303396501641,
+    "brier_validacao": 0.1360633274448252,
+    "variaveis": [
+      "sexo",
+      "raca",
+      "cotista",
+      "forma_ingresso",
+      "escola",
+      "idade_ingresso",
+      "log_renda",
+      "disciplinas_avaliadas",
+      "numero_reprovacoes",
+      "proporcao_reprovacoes",
+      "media_notas",
+      "media_faltas",
+      "proporcao_reprovacoes_faltas"
+    ],
+    "iteracoes": null,
+    "segundos_ajuste_final": 2.610000000000582
+  },
+  {
+    "bloco": "perfil_academico",
+    "modelo": "mlp",
+    "parametros": {
+      "alpha": 1.0,
+      "hidden_layer_sizes": [
+        32
+      ],
+      "learning_rate_init": 0.003
+    },
+    "brier_interno": 0.14224223390053917,
+    "limiares": {
+      "bruta": 0.75,
+      "calibrada": 0.76
+    },
+    "f1_macro_validacao": 0.7403665166447181,
+    "brier_validacao": 0.1377188863376362,
+    "variaveis": [
+      "sexo",
+      "raca",
+      "cotista",
+      "forma_ingresso",
+      "escola",
+      "idade_ingresso",
+      "log_renda",
+      "disciplinas_avaliadas",
+      "numero_reprovacoes",
+      "proporcao_reprovacoes",
+      "media_notas",
+      "media_faltas",
+      "proporcao_reprovacoes_faltas"
+    ],
+    "iteracoes": 132,
+    "segundos_ajuste_final": 5.2039999999979045
+  }
+]

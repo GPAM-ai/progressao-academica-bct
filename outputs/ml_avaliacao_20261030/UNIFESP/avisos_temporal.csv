@@ -1,0 +1,23 @@
+ajuste,modelo,categoria,mensagem,quantidade
+temporal/perfil/mlp/0/0,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/0/1,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/0/2,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/1/0,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/1/1,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/1/2,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/2/0,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/2/1,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/2/2,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/3/0,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/3/1,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/3/2,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/4/0,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/4/1,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/4/2,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/6/0,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/6/1,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/8/0,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/8/1,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/10/0,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/10/1,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1
+temporal/perfil/mlp/10/2,mlp,ConvergenceWarning,Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.,1

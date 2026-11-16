@@ -1,0 +1,103 @@
+{
+  "configuracoes": [
+    {
+      "bloco": "perfil",
+      "modelo": "mlp_optuna",
+      "parametros": {
+        "architecture": "32",
+        "alpha": 3.8839550872681965,
+        "learning_rate_init": 0.00017849312382247785
+      },
+      "brier_interno": 0.1729985704678727,
+      "limiar": 0.33,
+      "f1_macro_validacao": 0.5695130557515878,
+      "brier_validacao": 0.1296065463782294,
+      "segundos": 1.7180000000007567,
+      "variaveis": [
+        "sexo",
+        "raca",
+        "escola",
+        "cota",
+        "turno",
+        "renda",
+        "trabalho",
+        "familiar",
+        "graduacao_anterior",
+        "responsavel_financeiro",
+        "pessoas_renda",
+        "deslocamento_previsto",
+        "tem_filhos",
+        "idade_numerica"
+      ]
+    },
+    {
+      "bloco": "perfil",
+      "modelo": "xgboost",
+      "parametros": {
+        "balance": false,
+        "learning_rate": 0.03,
+        "max_depth": 2
+      },
+      "brier_interno": 0.17858550945917764,
+      "limiar": 0.4,
+      "f1_macro_validacao": 0.5511284605375331,
+      "brier_validacao": 0.1372104436159134,
+      "segundos": 0.125,
+      "variaveis": [
+        "sexo",
+        "raca",
+        "escola",
+        "cota",
+        "turno",
+        "renda",
+        "trabalho",
+        "familiar",
+        "graduacao_anterior",
+        "responsavel_financeiro",
+        "pessoas_renda",
+        "deslocamento_previsto",
+        "tem_filhos",
+        "idade_numerica"
+      ]
+    },
+    {
+      "bloco": "perfil",
+      "modelo": "svm_rbf",
+      "parametros": {
+        "C": 0.1,
+        "class_weight": "balanced",
+        "gamma": "scale"
+      },
+      "brier_interno": 0.1723714888220165,
+      "limiar": 0.37,
+      "f1_macro_validacao": 0.5872478854912166,
+      "brier_validacao": 0.13022019529507192,
+      "segundos": 0.375,
+      "variaveis": [
+        "sexo",
+        "raca",
+        "escola",
+        "cota",
+        "turno",
+        "renda",
+        "trabalho",
+        "familiar",
+        "graduacao_anterior",
+        "responsavel_financeiro",
+        "pessoas_renda",
+        "deslocamento_previsto",
+        "tem_filhos",
+        "idade_numerica"
+      ]
+    }
+  ],
+  "selecionados_validacao": [
+    {
+      "bloco": "perfil",
+      "modelo": "svm_rbf",
+      "f1_macro": 0.5872478854912166,
+      "brier": 0.13022019529507192,
+      "ordem": 6
+    }
+  ]
+}

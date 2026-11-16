@@ -17,7 +17,7 @@ figures = 0
 cells = 0
 for path in (ROOT/'notebooks').glob('*.ipynb'):
     raw = path.read_text(encoding='utf-8')
-    assert not re.search(r'bele2|Downloads|file:///', raw, re.I), path.name
+    assert not re.search(r'[A-Za-z]:[\\/]+Users[\\/]|file:///', raw, re.I), path.name
 for entry in manifest:
     path = ROOT/'notebooks'/entry['arquivo']
     assert hashlib.sha256(path.read_bytes()).hexdigest() == entry['publicado_sha256'], path.name

@@ -1,0 +1,38 @@
+{
+  "UNIFESP": {
+    "arquivo": "dados_processados/ml_recuperacao_2014_unifesp_15/base_ml_com_2014.csv",
+    "sha256": "fd35b059c062939c7e468251ed6c20e54cef8647e750e810b1edc5a8976e2280",
+    "n": 1668,
+    "ids_unicos": 1668,
+    "teste_preservado": true,
+    "treino_anos": [
+      2014,
+      2018
+    ],
+    "validacao_ano": 2019,
+    "teste_anos": [
+      2020,
+      2021
+    ],
+    "semestre_academico_conferido": false,
+    "unidade": "vinculo; nao comprova unicidade de pessoa"
+  },
+  "UFRN": {
+    "arquivo": "dados_processados/ml_evasao_ufrn_17/base_ml_ufrn_restrita.csv.gz",
+    "sha256": "1e2d8f14ae8d9f23e7924b68ea9d210ecee59f4dae0e259c90305357385cbb1b",
+    "n": 6685,
+    "ids_unicos": 6685,
+    "teste_preservado": true,
+    "treino_anos": [
+      2014,
+      2017
+    ],
+    "validacao_ano": 2018,
+    "teste_anos": [
+      2019,
+      2019
+    ],
+    "semestre_academico_conferido": true,
+    "unidade": "vinculo; nao comprova unicidade de pessoa"
+  }
+}

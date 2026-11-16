@@ -1,0 +1,137 @@
+[
+  {
+    "bloco": "perfil",
+    "modelo": "logistica_l2",
+    "parametros": {
+      "C": 0.1,
+      "class_weight": null
+    },
+    "brier_interno": 0.17442153333211854,
+    "limiares": {
+      "bruta": 0.4,
+      "calibrada": 0.35
+    },
+    "f1_macro_validacao": 0.57662100456621,
+    "brier_validacao": 0.13341756061691468,
+    "variaveis": [
+      "sexo",
+      "raca",
+      "escola",
+      "cota",
+      "turno",
+      "renda",
+      "trabalho",
+      "familiar",
+      "graduacao_anterior",
+      "responsavel_financeiro",
+      "pessoas_renda",
+      "deslocamento_previsto",
+      "tem_filhos",
+      "idade_numerica"
+    ],
+    "iteracoes": "[24]",
+    "segundos_ajuste_final": 0.06199999999807915
+  },
+  {
+    "bloco": "perfil",
+    "modelo": "naive_bayes",
+    "parametros": {
+      "alpha": 5.0
+    },
+    "brier_interno": 0.20434653110499582,
+    "limiares": {
+      "bruta": 0.62,
+      "calibrada": 0.37
+    },
+    "f1_macro_validacao": 0.5835466803208739,
+    "brier_validacao": 0.14893640419111587,
+    "variaveis": [
+      "sexo",
+      "raca",
+      "escola",
+      "cota",
+      "turno",
+      "renda",
+      "trabalho",
+      "familiar",
+      "graduacao_anterior",
+      "responsavel_financeiro",
+      "pessoas_renda",
+      "deslocamento_previsto",
+      "tem_filhos",
+      "idade"
+    ],
+    "iteracoes": null,
+    "segundos_ajuste_final": 0.04700000000593718
+  },
+  {
+    "bloco": "perfil",
+    "modelo": "random_forest",
+    "parametros": {
+      "class_weight": null,
+      "max_depth": 5,
+      "min_samples_leaf": 10
+    },
+    "brier_interno": 0.17306919969125065,
+    "limiares": {
+      "bruta": 0.36,
+      "calibrada": 0.34
+    },
+    "f1_macro_validacao": 0.57662100456621,
+    "brier_validacao": 0.1292383317941259,
+    "variaveis": [
+      "sexo",
+      "raca",
+      "escola",
+      "cota",
+      "turno",
+      "renda",
+      "trabalho",
+      "familiar",
+      "graduacao_anterior",
+      "responsavel_financeiro",
+      "pessoas_renda",
+      "deslocamento_previsto",
+      "tem_filhos",
+      "idade_numerica"
+    ],
+    "iteracoes": null,
+    "segundos_ajuste_final": 1.1719999999986612
+  },
+  {
+    "bloco": "perfil",
+    "modelo": "mlp",
+    "parametros": {
+      "alpha": 1.0,
+      "hidden_layer_sizes": [
+        32
+      ],
+      "learning_rate_init": 0.001
+    },
+    "brier_interno": 0.17962674847751559,
+    "limiares": {
+      "bruta": 0.44,
+      "calibrada": 0.33
+    },
+    "f1_macro_validacao": 0.57662100456621,
+    "brier_validacao": 0.13270363734830326,
+    "variaveis": [
+      "sexo",
+      "raca",
+      "escola",
+      "cota",
+      "turno",
+      "renda",
+      "trabalho",
+      "familiar",
+      "graduacao_anterior",
+      "responsavel_financeiro",
+      "pessoas_renda",
+      "deslocamento_previsto",
+      "tem_filhos",
+      "idade_numerica"
+    ],
+    "iteracoes": 238,
+    "segundos_ajuste_final": 1.5630000000019209
+  }
+]

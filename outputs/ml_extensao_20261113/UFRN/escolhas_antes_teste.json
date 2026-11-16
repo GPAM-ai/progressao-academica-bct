@@ -1,0 +1,176 @@
+{
+  "configuracoes": [
+    {
+      "bloco": "perfil",
+      "modelo": "mlp_optuna",
+      "parametros": {
+        "architecture": "128",
+        "alpha": 0.1585326643627242,
+        "learning_rate_init": 0.0001337462992015019
+      },
+      "brier_interno": 0.19616909286079645,
+      "limiar": 0.66,
+      "f1_macro_validacao": 0.5534890475073445,
+      "brier_validacao": 0.1855529457085478,
+      "segundos": 4.735000000000582,
+      "variaveis": [
+        "sexo",
+        "raca",
+        "cotista",
+        "forma_ingresso",
+        "escola",
+        "idade_ingresso",
+        "log_renda"
+      ]
+    },
+    {
+      "bloco": "perfil",
+      "modelo": "xgboost",
+      "parametros": {
+        "balance": false,
+        "learning_rate": 0.03,
+        "max_depth": 2
+      },
+      "brier_interno": 0.19693389038244882,
+      "limiar": 0.64,
+      "f1_macro_validacao": 0.5580031402974046,
+      "brier_validacao": 0.18556150794029236,
+      "segundos": 0.25,
+      "variaveis": [
+        "sexo",
+        "raca",
+        "cotista",
+        "forma_ingresso",
+        "escola",
+        "idade_ingresso",
+        "log_renda"
+      ]
+    },
+    {
+      "bloco": "perfil",
+      "modelo": "svm_rbf",
+      "parametros": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "gamma": 0.01
+      },
+      "brier_interno": 0.19666263710977824,
+      "limiar": 0.62,
+      "f1_macro_validacao": 0.5637720432246088,
+      "brier_validacao": 0.185322683865415,
+      "segundos": 4.014999999999418,
+      "variaveis": [
+        "sexo",
+        "raca",
+        "cotista",
+        "forma_ingresso",
+        "escola",
+        "idade_ingresso",
+        "log_renda"
+      ]
+    },
+    {
+      "bloco": "perfil_academico",
+      "modelo": "mlp_optuna",
+      "parametros": {
+        "architecture": "32",
+        "alpha": 1.0,
+        "learning_rate_init": 0.003
+      },
+      "brier_interno": 0.14224223390053917,
+      "limiar": 0.75,
+      "f1_macro_validacao": 0.7403665166447181,
+      "brier_validacao": 0.1377188863376362,
+      "segundos": 2.3280000000013388,
+      "variaveis": [
+        "sexo",
+        "raca",
+        "cotista",
+        "forma_ingresso",
+        "escola",
+        "idade_ingresso",
+        "log_renda",
+        "disciplinas_avaliadas",
+        "numero_reprovacoes",
+        "proporcao_reprovacoes",
+        "media_notas",
+        "media_faltas",
+        "proporcao_reprovacoes_faltas"
+      ]
+    },
+    {
+      "bloco": "perfil_academico",
+      "modelo": "xgboost",
+      "parametros": {
+        "balance": false,
+        "learning_rate": 0.03,
+        "max_depth": 2
+      },
+      "brier_interno": 0.14281840125719705,
+      "limiar": 0.66,
+      "f1_macro_validacao": 0.7451303396501641,
+      "brier_validacao": 0.13489912450313568,
+      "segundos": 0.2819999999992433,
+      "variaveis": [
+        "sexo",
+        "raca",
+        "cotista",
+        "forma_ingresso",
+        "escola",
+        "idade_ingresso",
+        "log_renda",
+        "disciplinas_avaliadas",
+        "numero_reprovacoes",
+        "proporcao_reprovacoes",
+        "media_notas",
+        "media_faltas",
+        "proporcao_reprovacoes_faltas"
+      ]
+    },
+    {
+      "bloco": "perfil_academico",
+      "modelo": "svm_rbf",
+      "parametros": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "gamma": 0.01
+      },
+      "brier_interno": 0.1423915210074678,
+      "limiar": 0.68,
+      "f1_macro_validacao": 0.743896544861563,
+      "brier_validacao": 0.1350932896829807,
+      "segundos": 5.421999999998661,
+      "variaveis": [
+        "sexo",
+        "raca",
+        "cotista",
+        "forma_ingresso",
+        "escola",
+        "idade_ingresso",
+        "log_renda",
+        "disciplinas_avaliadas",
+        "numero_reprovacoes",
+        "proporcao_reprovacoes",
+        "media_notas",
+        "media_faltas",
+        "proporcao_reprovacoes_faltas"
+      ]
+    }
+  ],
+  "selecionados_validacao": [
+    {
+      "bloco": "perfil",
+      "modelo": "logistica_l2",
+      "f1_macro": 0.5722757003519279,
+      "brier": 0.1839926256973523,
+      "ordem": 0
+    },
+    {
+      "bloco": "perfil_academico",
+      "modelo": "xgboost",
+      "f1_macro": 0.7451303396501641,
+      "brier": 0.13489912450313568,
+      "ordem": 5
+    }
+  ]
+}
